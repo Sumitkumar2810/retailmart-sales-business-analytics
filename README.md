@@ -27,20 +27,11 @@ This project transforms RetailMart's transactional data (`Customers`, `Products`
 
 ## Dashboard Previews
 
-### 1. Executive Overview
-![Executive Overview](01_executive_overview.png)
+### 1. Sales & Business Performance Dashboard
+![Sales Dashboard](retalsalesdashboard01.png)
 
-### 2. Product Performance
-![Product Performance](02_product_performance.png)
-
-### 3. Regional Performance
-![Regional Performance](03_regional_performance.png)
-
-### 4. Customer Insights
-![Customer Insights](04_customer_insights.png)
-
-### 5. Business Insights
-![Business Insights](05_business_insights.png)
+### 2. Business Insights & Recommendations
+![Business Insights](retailsalesdashboard02.png)
 
 ---
 
